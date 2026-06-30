@@ -1,0 +1,7 @@
+Model Accuracy Results:
+------------------------
+Logistic Regression Accuracy: 82.83%
+Decision Tree Accuracy: 61.62%
+Random Forest Accuracy: 78.79%
+
+Best Model: Logistic Regression (82.83%)

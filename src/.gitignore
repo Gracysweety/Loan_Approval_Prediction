@@ -1,0 +1,13 @@
+# Environments
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Mac system files
+.DS_Store
+
+# (Optional) You can choose to ignore the dataset if it was massive, 
+# but since ours is small, we will let GitHub upload it so others can test your code!
